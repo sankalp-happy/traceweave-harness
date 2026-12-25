@@ -61,8 +61,8 @@ command that regenerates it.
 - `results/click.oracle.jsonl`, `results/toolz.oracle.jsonl`: oracle runs, 140 tasks × 2 arms.
 - Headline (oracle ceiling): treatment static 1/17 vs fused 9/17, exact p ≈ 0.008;
   placebo 108/123 in both arms.
-- No saved LLM results are reported yet: the 78-row gpt-oss-20b pilot (whole-line edits) sits in
-  `results/pilot/` and is left out of every page. LLM verdicts on the live page come from that session only, and say so.
+- Study 1 and Study 2 LLM results are in `results/resolve/` and `results/agent/`. The pilot has none:
+  its 78-row gpt-oss-20b run (whole-line edits) sits in `results/pilot/` and is left out of every page. LLM verdicts on the live page come from that session only, and say so.
 
 ## Product Principles
 

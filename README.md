@@ -255,12 +255,13 @@ package metadata. The verdict only counts *new* failures.)
 
 ---
 
-## Results so far
+## Pilot study: results
 
-**Oracle only, so far.** These numbers are the *ceiling*: what a perfect editor
-could do with each arm's context. No LLM has been run yet. The Claude adapter
-is wired and was checked against a mocked transport, but a live run needs
-credentials. Produced by `python3 tw.py report results/*.jsonl` on 2026-10-10.
+**Oracle only.** These numbers are the *ceiling*: what a perfect editor
+could do with each arm's context. No LLM result is reported for the pilot: its one
+LLM run (gpt-oss-20b, 78 rows in `results/pilot/`) is left out, see Threats to validity.
+Study 1's LLM results are in the table at the top, and Study 2's are in `results/agent/`.
+Produced by `python3 tw.py report results/*.jsonl` on 2026-10-10.
 
 | | tasks | static arm passes | fused arm passes | fused only | static only | exact p |
 |---|---|---|---|---|---|---|
